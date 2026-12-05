@@ -1,0 +1,28 @@
+{
+  "id": "./HAECS.html",
+  "name": "HAECS · Quirófano y Estudio",
+  "short_name": "HAECS",
+  "description": "Simulador educativo de anestesiología. No es un dispositivo médico.",
+  "lang": "es-MX",
+  "start_url": "./HAECS.html",
+  "scope": "./",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "display": "standalone",
+  "background_color": "#151e2b",
+  "theme_color": "#151e2b",
+  "icons": [
+    {
+      "src": "iconos/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "iconos/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
